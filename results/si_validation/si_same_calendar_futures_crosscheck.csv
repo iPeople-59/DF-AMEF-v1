@@ -1,0 +1,4 @@
+﻿subset,pairs,identical_low_and_high,no_change_all_sessions,secondary_quote_unchanged,available_same_contract_pairs,same_contract_any_move,same_contract_gt_0_5pct,same_contract_median_abs_return_pct,spot_persistence_mape
+all,672,529,529,554,672,659,454,0.8873115239,0.1826257740
+same_target_quote,529,529,529,507,529,519,345,0.7826610476,0.0000000000
+different_target_quote,143,0,0,47,143,140,109,1.2259194396,0.8582134275

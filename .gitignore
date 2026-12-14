@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.npz
+*.zip
+data/
+数据/
+数据_工业硅SI/
+*.bak
